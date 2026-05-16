@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CaffeShop HEMU KOPI LAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand">HEMU KOPI LAI</div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow">CaffeShop Premium</p>
+        <h1>SELAMAT DATANG DI CaffeShop HEMU KOPI LAI</h1>
+        <p class="tagline">Warnai Harimu Dengan Secangkir Kopi Bukan dengan Dia Yang Tidak Pasti......CUUUAAAKSSSS</p>
+        <div class="hero-actions">
+          <a href="#menu" class="secondary-btn">Lihat Menu</a>
+          <a href="#menu" class="primary-btn">Pesan Sekarang</a>
+          <a href="#payment" class="secondary-btn">Pembayaran</a>
+        </div>
+      </div>
+
+      <aside class="featured-card">
+        <span class="featured-label">Produk Beseler</span>
+        <h2>Capuchino Late</h2>
+        <p>Perpaduan kopi lembut, susu creamy, dan foam halus dengan sentuhan mewah khas HEMU KOPI LAI.</p>
+        <div class="featured-price">Rp 35.000</div>
+      </aside>
+    </div>
+
+    <div class="scroll-cue">
+      <span>Scroll ke bawah untuk lihat menu</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="coffee-animation-section" id="animation">
+      <div class="coffee-stage reveal-on-scroll">
+        <img src="assets/images/capucino-animation.webp" alt="Animasi Capucino" class="coffee-hero-image">
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Menu Pilihan</p>
+        <h2>Pilih lebih dari satu menu favoritmu</h2>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h3>Menu Kopi</h3>
+          <div class="menu-list" id="coffee-menu"></div>
+        </div>
+
+        <div class="menu-card">
+          <h3>Menu Makanan</h3>
+          <div class="menu-list" id="snack-menu"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="payment-section" id="payment">
+      <div class="section-heading">
+        <p class="eyebrow">Pembayaran</p>
+        <h2>Selesaikan pesanan Kaka di sini</h2>
+      </div>
+
+      <div class="payment-layout">
+        <form class="payment-form" id="order-form">
+          <label for="customerName">Nama Pemesan</label>
+          <input type="text" id="customerName" name="customerName" placeholder="Masukkan nama kaka" required>
+
+          <label for="paymentMethod">Metode Pembayaran</label>
+          <select id="paymentMethod" name="paymentMethod" required>
+            <option value="">Pilih metode pembayaran</option>
+            <option value="Cash">Cash</option>
+            <option value="QRIS">QRIS</option>
+            <option value="Transfer Bank">Transfer Bank</option>
+          </select>
+
+          <div class="summary-box">
+            <h3>Ringkasan Pesanan</h3>
+            <div id="selected-items">Belum ada menu dipilih.</div>
+            <div class="promo-box" id="promo-box">Belum ada promo aktif.</div>
+            <div class="summary-total">
+              <span>Subtotal</span>
+              <strong id="total-price">Rp 0</strong>
+            </div>
+            <div class="summary-discount" id="summary-discount-row">
+              <span>Diskon</span>
+              <strong id="discount-price">Rp 0</strong>
+            </div>
+            <div class="summary-grand-total">
+              <span>Total Bayar</span>
+              <strong id="grand-total-price">Rp 0</strong>
+            </div>
+          </div>
+
+          <button type="submit" class="primary-btn full-width">Bayar Sekarang</button>
+          <div class="success-message" id="success-message" aria-live="polite"></div>
+          <div class="receipt" id="receipt">
+            <div class="receipt-header">
+              <h3>Struk Pembayaran</h3>
+              <p class="receipt-brand">CaffeShop HEMU KOPI LAI</p>
+            </div>
+
+            <div class="receipt-meta">
+              <p><span>Nama</span><strong id="receipt-name">-</strong></p>
+              <p><span>Metode</span><strong id="receipt-method">-</strong></p>
+              <p><span>Tanggal</span><strong id="receipt-date">-</strong></p>
+            </div>
+
+            <div class="receipt-items" id="receipt-items">
+              <p>Belum ada transaksi.</p>
+            </div>
+
+            <div class="receipt-bonus" id="receipt-bonus">
+              <p>Belum ada bonus atau promo.</p>
+            </div>
+
+            <div class="receipt-discount" id="receipt-discount-row">
+              <span>Diskon</span>
+              <strong id="receipt-discount">Rp 0</strong>
+            </div>
+
+            <div class="receipt-total">
+              <span>Total Bayar</span>
+              <strong id="receipt-total">Rp 0</strong>
+            </div>
+
+            <button type="button" class="secondary-btn full-width" id="print-receipt">Cetak Struk</button>
+
+            <p class="receipt-thanks">Terima Kasih Kaka Manis, Semoga Pesanan Kaka Bisa Kembalikan Mood Kaka</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
